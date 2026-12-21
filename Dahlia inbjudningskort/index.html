@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>Inbjudan</title>
   <style>
     * {
@@ -76,6 +77,23 @@
       transform: rotateY(180deg);
     }
 
+    /* Liten etikett nere till höger – endast på framsidan */
+    .flip-badge {
+      position: absolute;
+      right: clamp(10px, 2.2vw, 18px);
+      bottom: clamp(10px, 2.2vw, 18px);
+      padding: 0.42rem 0.72rem;
+      border-radius: 999px;
+      background: rgba(24, 22, 20, 0.72);
+      color: #fff;
+      font-size: clamp(0.75rem, 1.3vw, 0.9rem);
+      letter-spacing: 0.02em;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      pointer-events: none;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+    }
+
     .hint {
       font-size: clamp(0.88rem, 1.4vw, 1.05rem);
       letter-spacing: 0.02em;
@@ -97,6 +115,7 @@
     <div class="card" id="card">
       <div class="card-face card-front">
         <img src="Bilder/1.png" alt="Inbjudningskort framsida" />
+        <span class="flip-badge">Klicka / tryck här</span>
       </div>
       <div class="card-face card-back">
         <img src="Bilder/2.png" alt="Inbjudningskort baksida" />
